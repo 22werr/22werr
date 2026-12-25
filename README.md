@@ -23,9 +23,13 @@ I like solving problems: finding out why something doesn't work, getting an answ
 - **Data:** Excel, including pivot tables, Solver and what-if analysis
 - **Used in my projects:** JavaScript, HTML, CSS, Cloudflare Workers
 
-## 🎮 Outside university
+## 🏔️ Outside university
 
-Gaming, esports, and whatever is new in tech and AI.
+I love hiking, skiing and pretty much anything that gets me outdoors. I'm also into esports and gaming in general, and I follow what's new in tech and AI.
+
+## 🌍 New projects, people and places
+
+I'm always open to new projects to get involved in and new people to build things with. I also like exploring new places, the kind where you can clear your head and come back with fresh ideas.
 
 ## 📫 Let's connect
 
