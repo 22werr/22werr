@@ -1,36 +1,31 @@
 # Hi, I'm Radu 👋
 
-I'm a first-year Economic Informatics student at the West University of Timișoara. I chose it mainly for the programming. The economics side is a useful extra, because it gives me real questions to work on.
+I'm in my first year of Economic Informatics at the West University of Timișoara. I picked it mainly for the programming. The economics is a bonus, because it gives me real questions to work on.
 
-I like solving problems: finding out why something doesn't work, getting an answer out of data, or picking up a tool I haven't used before.
+I like figuring out why something doesn't work. Getting one clear answer out of a messy pile of data is fun too, and so is trying a tool I've never touched before.
 
-## 🎯 What I'm focused on
+## 🎯 Right now
 
-- **Practical apps:** tools people can use at work, starting from a real need.
-- **Data analysis:** going from raw data to a clear answer, and checking that the numbers are right.
-- **Strong foundations:** algorithms and programming, my main goal for the next year.
+For the next year my plan is simple: get properly good at the basics, algorithms and programming. On the side I build small apps that people could use at work, and I dig through data.
 
 ## 🚀 Projects
 
-- **[ShelfCount](https://github.com/22werr/shelfcount)** | *JavaScript, HTML, CSS, Cloudflare Workers*<br>
-  A stock tracking app for shops, built for phones first. It has guided stock counts, bulk edit, charts and three access levels: admin, editor and viewer.
-- **[AI supercomputers analysis](https://github.com/22werr/ai-supercomputers-analysis)** | *Excel, Python*<br>
-  Where 482 AI supercomputers are, what they cost and whose chips they use. One result: the United States has 71% of the known cost.
+**[ShelfCount](https://github.com/22werr/shelfcount)** (JavaScript, HTML, CSS, Cloudflare Workers) is a stock app for shops. You count the shelves from your phone and it tells you what runs out next. Admins, editors and viewers each see and change only what they should.
+
+**[AI supercomputers analysis](https://github.com/22werr/ai-supercomputers-analysis)** (Excel, Python) looks at 482 AI supercomputers: where they are, what they cost and whose chips are inside. The United States has 71% of the known cost.
 
 ## 🛠️ Tech
 
-- **Languages:** Python, C/C++, SQL
-- **Data:** Excel, including pivot tables, Solver and what-if analysis
-- **Used in my projects:** JavaScript, HTML, CSS, Cloudflare Workers
+I work with Python, C/C++, SQL and Excel, including pivot tables and Solver. My projects also use JavaScript, HTML, CSS and Cloudflare Workers.
 
 ## 🏔️ Outside university
 
-I love hiking, skiing and pretty much anything that gets me outdoors. I'm also into esports and gaming in general, and I follow what's new in tech and AI.
+Hiking, skiing, pretty much anything that gets me outside. Indoors it's mostly esports and gaming, plus whatever is new in tech and AI.
 
 ## 🌍 New projects, people and places
 
-I'm always open to new projects to get involved in and new people to build things with. I also like exploring new places, the kind where you can clear your head and come back with fresh ideas.
+If you're working on something and could use one more person, tell me about it. I'm always up for meeting new people and seeing new places. I come back from them with a clearer head.
 
 ## 📫 Let's connect
 
-I'm looking for an **internship or a junior role** in software or data, where I can learn from experienced people and work on real projects.
+I'm looking for an **internship or a junior role** in software or data, somewhere I can learn from people who know more than I do.
