@@ -1,6 +1,6 @@
 # Hi, I'm Radu 👋
 
-I'm in my first year of Economic Informatics at the West University of Timișoara. I picked it mainly for the programming. The economics is a bonus, because it gives me real questions to work on.
+I'm in my first year of Economic Informatics at the West University of Timișoara. I picked it for the programming and the data analysis. The business side is a plus, because it gives me real questions to work on.
 
 I like figuring out why something doesn't work. Getting one clear answer out of a messy pile of data is fun too, and so is trying a tool I've never touched before.
 
